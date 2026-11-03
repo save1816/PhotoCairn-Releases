@@ -1,8 +1,8 @@
 {
-  "version": "0.8.0",
-  "publishedAt": "2026-10-31T06:51:10Z",
-  "installerUrl": "https://github.com/save1816/PhotoCairn-Releases/releases/download/v0.8.0/PhotoCairn-Setup-0.8.0.exe",
-  "sha256": "731872C9E204469C2A5D4F7B55B736626749E1D2F2D18360D7333E0C0B41F660",
-  "releaseNotesUrl": "https://github.com/save1816/PhotoCairn-Releases/releases/tag/v0.8.0",
+  "version": "0.9.0",
+  "publishedAt": "2026-11-03T18:16:11Z",
+  "installerUrl": "https://github.com/save1816/PhotoCairn-Releases/releases/download/v0.9.0/PhotoCairn-Setup-0.9.0.exe",
+  "sha256": "C6DF4880C66D83EC6CBB932375DBAEC0834852FEF65744D3308F0CF7983E1F7E",
+  "releaseNotesUrl": "https://github.com/save1816/PhotoCairn-Releases/releases/tag/v0.9.0",
   "minimumSupportedVersion": "0.5.0"
 }
